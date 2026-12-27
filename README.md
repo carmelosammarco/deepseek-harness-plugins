@@ -6,7 +6,7 @@ Five independent plugins for [DeepSeek Harness](https://github.com/deepseek-ai/d
 
 | Plugin | .tgz ↓ |
 | --- | --- |
-| **[Codex CLI](#codex-cli)**<br>Start a Codex chat or delegate a task | [1.0.1 ↓](packages/codex-cli-1.0.1.tgz?raw=1) |
+| **[Codex CLI](#codex-cli)**<br>Start a Codex chat or delegate a task | [1.0.3 ↓](packages/codex-cli-1.0.1.tgz?raw=1) |
 | **[Composio Connect](#composio-connect)**<br>Choose which connected accounts Harness can use | [1.1.0 ↓](packages/composio-connect-1.1.0.tgz?raw=1) |
 | **[Archive Manager](#archive-manager)**<br>Search archived chats and delete selected conversations | [2.1.0 ↓](packages/archive-manager-2.1.0.tgz?raw=1) |
 | **[Workspace Editor](#workspace-editor)**<br>Browse and edit project files beside your chat | [2.1.0 ↓](packages/workspace-editor-2.1.0.tgz?raw=1) |
