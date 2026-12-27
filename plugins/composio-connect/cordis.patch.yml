@@ -1,0 +1,3 @@
+- insert:
+    - id: composio-platform
+      name: '@local/composio-platform'

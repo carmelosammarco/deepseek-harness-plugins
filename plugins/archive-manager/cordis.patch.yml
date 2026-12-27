@@ -1,0 +1,3 @@
+- insert:
+    - id: archive-management-local
+      name: dsh-archive-management-local

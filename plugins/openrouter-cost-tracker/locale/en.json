@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "OpenRouter Cost Tracker",
+    "description": "Shows confirmed OpenRouter charges, estimates, and input and output tokens by project in Settings → OpenRouter cost."
+  }
+}

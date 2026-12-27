@@ -1,0 +1,354 @@
+.we {
+  color-scheme: light dark;
+  container-type: inline-size;
+  position: relative;
+  --bg: light-dark(#fff, #181e29);
+  --side: light-dark(#f5f8fc, #202937);
+  --line: light-dark(#dce4ef, #364357);
+  --ink: light-dark(#213451, #dae6f6);
+  --muted: light-dark(#536985, #aebfd8);
+  --blue: light-dark(#2356ce, #91baff);
+  --tint: light-dark(#e2edff, #293f62);
+  --red: light-dark(#ae2439, #ffa1aa);
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    13px/1.45 system-ui,
+    sans-serif;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+.dark .we,
+[data-theme='dark'] .we {
+  color-scheme: dark;
+}
+.light .we,
+[data-theme='light'] .we {
+  color-scheme: light;
+}
+.we * {
+  box-sizing: border-box;
+}
+.we
+  :where(
+    header,
+    footer,
+    .we-row,
+    .we-tabs,
+    .we-tabs > div,
+    .we-body,
+    .we-path
+  ) {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  min-width: 0;
+}
+.we header,
+.we footer {
+  flex: none;
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--line);
+  overflow: auto;
+}
+.we > header {
+  background: var(--side);
+  padding: 7px 8px;
+}
+.we .grow {
+  flex: 1;
+}
+.we button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  gap: 6px;
+  min-height: 29px;
+  padding: 4px 7px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.we svg {
+  flex: none;
+}
+.we button:hover:enabled,
+.we button.on,
+.we .highlight {
+  color: var(--blue);
+  background: var(--tint);
+}
+.we button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+.we button:focus-visible,
+.we input:focus {
+  outline: 2px solid var(--blue);
+  outline-offset: -2px;
+}
+.we .project {
+  font-weight: 650;
+  flex: 0 1 auto;
+  min-width: 36px;
+  overflow: hidden;
+  justify-content: flex-start;
+}
+.we .we-body {
+  align-items: stretch;
+  flex: 1;
+  min-height: 0;
+  gap: 0;
+}
+.we aside,
+.we .we-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.we aside {
+  background: var(--side);
+}
+.we aside strong {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: var(--muted);
+  padding-left: 6px;
+}
+.we .we-tree {
+  overflow: auto;
+  padding: 6px 3px;
+}
+.we .we-row {
+  border-radius: 6px;
+  gap: 0;
+}
+.we .we-item {
+  flex: 1;
+  justify-content: flex-start;
+  min-width: 0;
+  padding: 7px 4px;
+}
+.we .we-item span,
+.we > footer span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.we .we-row svg,
+.we .project svg,
+.we .current {
+  color: var(--blue);
+}
+.we .we-row button:last-child {
+  opacity: 0.58;
+}
+.we .split {
+  width: 5px;
+  cursor: col-resize;
+  touch-action: none;
+  border-left: 1px solid var(--line);
+}
+.we .split:hover {
+  background: var(--tint);
+}
+.we .we-main {
+  flex: 1;
+}
+.we .we-tabs,
+.we .we-path {
+  overflow: auto;
+  flex: none;
+  gap: 0;
+}
+.we .we-tabs {
+  background: var(--side);
+  border-bottom: 1px solid var(--line);
+}
+.we .we-tabs > div {
+  border-right: 1px solid var(--line);
+  padding: 3px;
+  flex: none;
+  border-top: 2px solid transparent;
+}
+.we .we-tabs .current {
+  background: var(--bg);
+  border-top-color: var(--blue);
+  font-weight: 600;
+}
+.we .we-path {
+  color: var(--muted);
+  font-size: 12px;
+  padding: 2px 6px;
+}
+.we .we-main header {
+  padding-top: 0;
+}
+.we .we-code {
+  min-height: 0;
+  flex: 1;
+  overflow: hidden;
+}
+.we .cm-editor {
+  height: 100%;
+  font-size: var(--font);
+  color: var(--ink);
+}
+.we .cm-editor.cm-focused {
+  outline: none;
+}
+.we .cm-scroller {
+  font-family: ui-monospace, Menlo, monospace;
+  line-height: 1.65;
+}
+.we .cm-content {
+  padding: 10px 0;
+}
+.we .cm-line {
+  padding: 0 12px;
+}
+.we .cm-editor .cm-gutters,
+.we .cm-panels,
+.we .cm-tooltip {
+  color: var(--muted);
+  background: var(--side);
+  border-color: var(--line);
+}
+.we .cm-editor :is(.cm-activeLine, .cm-activeLineGutter) {
+  background: var(--tint);
+}
+.we .cm-editor .cm-cursor {
+  border-left-color: var(--ink);
+}
+.we .cm-editor .cm-content {
+  caret-color: var(--ink);
+}
+.we .cm-search input {
+  color: var(--ink);
+  background: var(--bg);
+}
+.we > footer {
+  border-top: 1px solid var(--line);
+  border-bottom: none;
+  padding: 2px 10px;
+  font-size: 11px;
+  color: var(--muted);
+  gap: 7px;
+  min-height: 30px;
+}
+.we > footer svg {
+  color: light-dark(#008165, #53dbb8);
+}
+.we > footer b {
+  color: var(--blue);
+}
+.we [role='alert'] {
+  padding: 7px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--red);
+  background: var(--side);
+  overflow-wrap: anywhere;
+}
+.we dialog {
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  width: min(420px, 92vw);
+  max-height: 80vh;
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 14px 60px #10234233;
+}
+.we dialog::backdrop {
+  background: #09162a55;
+}
+.we dialog header,
+.we dialog footer {
+  justify-content: space-between;
+  padding: 5px 0;
+}
+.we dialog footer {
+  border: 0;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+.we dialog input {
+  padding: 9px;
+  width: 100%;
+  background: var(--side);
+  border: 1px solid var(--line);
+  color: inherit;
+  border-radius: 6px;
+  font: inherit;
+  margin: 8px 0;
+}
+.we dialog > button,
+.we dialog form > button {
+  width: 100%;
+  justify-content: flex-start;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: left;
+  padding: 9px;
+}
+.we p,
+.we dialog strong {
+  margin: 10px;
+  overflow-wrap: anywhere;
+}
+.we .danger {
+  color: var(--red);
+}
+.we .primary,
+.we button[aria-label='Salva']:enabled {
+  background: #2356ce;
+  color: white;
+}
+.we .compare {
+  width: min(1000px, 94vw);
+}
+.we .versions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.we .versions pre {
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: var(--side);
+  max-height: 45vh;
+  padding: 10px;
+}
+@media (max-width: 600px) {
+  .we .versions {
+    grid-template-columns: 1fr;
+  }
+}
+@container (max-width:560px) {
+  .we header button span,
+  .we .format {
+    display: none;
+  }
+  .we header button {
+    padding: 4px 6px;
+  }
+  .we .we-main header {
+    gap: 1px;
+  }
+  .we .we-row button {
+    min-height: 36px;
+  }
+}

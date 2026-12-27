@@ -1,0 +1,17 @@
+- insert:
+    - id: subagent-codex
+      name: '@carmelosammarco/dsh-subagent-codex-cli'
+    - id: tool-subagent-codex
+      name: '@deepseek-ai/dsh-tool-subagent'
+      config:
+        provider: codex
+        toolName: subagent_codex
+        maxDepth: provider-managed
+    - id: preset-codex-cli-personale
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: codex-cli-personale
+        name: Codex
+        description: Conversazione con la tua CLI Codex, con scelta di modello e ragionamento.
+        order: 5
+        plugins: []
