@@ -1,5 +1,9 @@
 # 1.0.1
 
+- Rimosso il limite massimo per gli otto moduli DSH, mantenendo le versioni minime precedenti.
+- Estesi i test del manifest a versioni future simulate, incluse le prerelease.
+- Estesa la compatibilità degli otto moduli DSH alla serie 0.4.x dalla 0.4.0-rc.1, mantenendo la serie 0.3.x dalla 0.3.0-rc.1.
+- Aggiunto un test del manifest con il controllo di compatibilità integrato in Harness.
 - Rimosso il pulsante “Delega a Codex” accanto ai permessi di scrittura. Il comando `/codex` resta disponibile nelle chat Standard e PTC.
 
 # 1.0.0
